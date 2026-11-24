@@ -1,17 +1,23 @@
-# evently
+# Evently — Event Management App
 
-A new Flutter project.
+A Flutter event-management app backed by Firebase, with a real-time event feed,
+category filtering, favourites, owner-only editing, and full English/Arabic
+support with RTL.
 
-## Getting Started
+![Evently](link-to-your-gif-or-screenshot)
 
-This project is a starting point for a Flutter application.
+## Features
+- Email/password and Google Sign-In authentication
+- Real-time event feed backed by Cloud Firestore Streams
+- Category filtering
+- Favourites with atomic Firestore writes
+- Create / edit / delete restricted to the event owner (Firestore security rules)
+- Full EN/AR localization with RTL layout switching
+- Persistent dark / light theming
+- First-run onboarding flow
+- Native splash screen
 
-A few resources to get you started if this is your first Flutter project:
+## Tech
+`Flutter` · `Dart` · `Firebase Auth` · `Cloud Firestore` · `Provider` · `easy_localization`
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Architecture
